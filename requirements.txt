@@ -1,0 +1,15 @@
+# Core data processing
+numpy
+pandas
+scipy
+soundfile
+
+# Machine learning model
+tensorflow
+tensorflow-hub
+tf-keras
+
+# Evaluation and visualization
+scikit-learn
+matplotlib
+tqdm
